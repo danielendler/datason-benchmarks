@@ -17,7 +17,7 @@ on:
         - versions
 
 env:
-  PYTHON_VERSION: '3.12.0'
+  PYTHON_VERSION: '3.12.16'
   WEEKLY_DIR: 'data/results/weekly'
 
 permissions:
@@ -32,10 +32,10 @@ jobs:
     
     steps:
     - name: 🔄 Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       
     - name: 🐍 Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ env.PYTHON_VERSION }}
     
@@ -50,7 +50,7 @@ jobs:
         python -c 'import json; from pathlib import Path; version_scenarios = {"large_nested_structures": {"description": "Complex nested data structures for version comparison", "data": {"levels": [{"level": i, "data": {f"key_{j}": f"value_{j}" for j in range(10)}} for i in range(20)]}}, "high_frequency_serialization": {"description": "Repetitive serialization tasks", "data": [{"id": i, "payload": f"data_{i}" * 100} for i in range(100)]}}; Path("data/synthetic/weekly").mkdir(exist_ok=True); json.dump(version_scenarios, open("data/synthetic/weekly/version_comparison_data.json", "w"), indent=2); print("✅ Enhanced test data generated")'
     
     - name: 📤 Upload enhanced test data
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: enhanced-test-data
         path: data/synthetic/weekly/
@@ -62,10 +62,10 @@ jobs:
     
     steps:
     - name: 🔄 Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       
     - name: 🐍 Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ env.PYTHON_VERSION }}
     
@@ -83,7 +83,7 @@ jobs:
         python -c 'print("📋 Verifying competitive library installations..."); import datason, orjson, ujson, json, pickle, msgpack, jsonpickle; print("🏁 Core competitive libraries verified successfully")'
     
     - name: ⬇️ Download test data
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v7
       with:
         name: enhanced-test-data
         path: data/synthetic/
@@ -176,7 +176,7 @@ jobs:
         fi
 
     - name: 📤 Upload comprehensive weekly results
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: weekly-comprehensive-results-${{ github.run_id }}
         path: |
