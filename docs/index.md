@@ -1,15 +1,15 @@
 # DataSON Benchmarks - Live Results
 
-Last updated: 2026-12-06 09:40
+Last updated: 2026-12-07 10:46
 
 ## 📊 Available Benchmark Reports
 
 ### 🚀 Latest Daily Benchmarks
 Automated benchmark results from our CI system:
 
-- [📊 Daily Comprehensive 20250829 091146](results/daily_comprehensive_20250829_091146_report.html) - Daily benchmark analysis
 - [📊 Daily Comprehensive 20250829 084936](results/daily_comprehensive_20250829_084936_report.html) - Daily benchmark analysis
-- [📊 Daily Api Modes 20261028 120811](results/daily_api_modes_20261028_120811_report.html) - Daily benchmark analysis
+- [📊 Daily Api Modes 20261104 134714](results/daily_api_modes_20261104_134714_report.html) - Daily benchmark analysis
+- [📊 Daily Api Modes 20261109 151220](results/daily_api_modes_20261109_151220_report.html) - Daily benchmark analysis
 
 ### 🗓️ Weekly Reports
 Comprehensive weekly benchmark analysis:
