@@ -31,10 +31,10 @@ jobs:
     
     steps:
     - name: 🔄 Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       
     - name: 🐍 Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ env.PYTHON_VERSION }}
     
@@ -171,7 +171,7 @@ jobs:
         fi
 
     - name: 📤 Upload daily results
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: daily-results-${{ github.run_id }}
         path: |
