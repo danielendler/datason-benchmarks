@@ -42,8 +42,10 @@ class TestImprovedBenchmarkRunner(unittest.TestCase):
     
     def test_datason_methods_configuration(self):
         """Test that DataSON methods are properly configured"""
-        expected_methods = ['serialize', 'dump_secure', 'save_string', 'deserialize', 
-                          'load_basic', 'load_smart', 'dump_json', 'loads_json']
+        expected_methods = [
+            'serialize', 'dump_secure', 'dump_fast', 'deserialize',
+            'load_basic', 'load_smart', 'dumps', 'loads',
+        ]
         
         for method in expected_methods:
             self.assertIn(method, self.runner.datason_methods)
