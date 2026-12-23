@@ -1,28 +1,28 @@
 # DataSON Benchmarks - Live Results
 
-Last updated: 2026-12-22 08:14
+Last updated: 2026-12-23 08:03
 
 ## 📊 Available Benchmark Reports
 
 ### 🚀 Latest Daily Benchmarks
 Automated benchmark results from our CI system:
 
-- [📊 Daily Api Modes 20261107 122808](results/daily_api_modes_20261107_122808_report.html) - Daily benchmark analysis
-- [📊 Daily Api Modes 20261109 151220](results/daily_api_modes_20261109_151220_report.html) - Daily benchmark analysis
-- [📊 Daily Api Modes 20261016 104328](results/daily_api_modes_20261016_104328_report.html) - Daily benchmark analysis
+- [📊 Daily Api Modes 20261110 142110](results/daily_api_modes_20261110_142110_report.html) - Daily benchmark analysis
+- [📊 Daily Comprehensive 20250829 090006](results/daily_comprehensive_20250829_090006_report.html) - Daily benchmark analysis
+- [📊 Daily Api Modes 20261112 143850](results/daily_api_modes_20261112_143850_report.html) - Daily benchmark analysis
 
 ### 🗓️ Weekly Reports
 Comprehensive weekly benchmark analysis:
 
-- [📈 Weekly Comprehensive 20260817 073451](results/weekly_comprehensive_20260817_073451_report.html) - Weekly analysis
-- [📈 Weekly Comprehensive 20260914 131521](results/weekly_comprehensive_20260914_131521_report.html) - Weekly analysis
+- [📈 Weekly Comprehensive 20260615 124953](results/weekly_comprehensive_20260615_124953_report.html) - Weekly analysis
+- [📈 Weekly Comprehensive 20261026 132829](results/weekly_comprehensive_20261026_132829_report.html) - Weekly analysis
 
 ### 🔄 CI Integration Reports
 Historical CI benchmark results:
 
-- [⚡ Complete Analysis](results/ci_20250619_031310_15748485051_complete_report.html) - Full benchmark suite
 - [⚡ Complete Analysis](results/ci_20250619_124048_15758084815_complete_report.html) - Full benchmark suite
-- [⚡ Complete Analysis](results/ci_20250618_031200_15722975520_complete_report.html) - Full benchmark suite
+- [⚡ Complete Analysis](results/ci_20250619_031310_15748485051_complete_report.html) - Full benchmark suite
+- [⚡ Complete Analysis](results/ci_20250617_190115_15715889038_complete_report.html) - Full benchmark suite
 
 ## ⚙️ System Features
 
