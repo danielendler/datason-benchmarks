@@ -1,6 +1,6 @@
 # DataSON Benchmarks - Live Results
 
-Last updated: 2026-12-25 08:21
+Last updated: 2026-12-26 07:58
 
 ## 📊 Available Benchmark Reports
 
@@ -9,20 +9,20 @@ Automated benchmark results from our CI system:
 
 - [📊 Daily Api Modes 20261023 110128](results/daily_api_modes_20261023_110128_report.html) - Daily benchmark analysis
 - [📊 Daily Api Modes 20261026 121643](results/daily_api_modes_20261026_121643_report.html) - Daily benchmark analysis
-- [📊 Daily Api Modes 20261021 111042](results/daily_api_modes_20261021_111042_report.html) - Daily benchmark analysis
+- [📊 Daily Api Modes 20261102 144703](results/daily_api_modes_20261102_144703_report.html) - Daily benchmark analysis
 
 ### 🗓️ Weekly Reports
 Comprehensive weekly benchmark analysis:
 
-- [📈 Weekly Comprehensive 20260615 124953](results/weekly_comprehensive_20260615_124953_report.html) - Weekly analysis
 - [📈 Weekly Comprehensive 20261026 132829](results/weekly_comprehensive_20261026_132829_report.html) - Weekly analysis
+- [📈 Weekly Comprehensive 20260810 081445](results/weekly_comprehensive_20260810_081445_report.html) - Weekly analysis
 
 ### 🔄 CI Integration Reports
 Historical CI benchmark results:
 
 - [⚡ Complete Analysis](results/ci_20250619_124048_15758084815_complete_report.html) - Full benchmark suite
+- [⚡ Complete Analysis](results/ci_20250619_031310_15748485051_complete_report.html) - Full benchmark suite
 - [⚡ Competitive Analysis](results/ci_20250617_072841_15700926427_competitive_report.html) - Library comparison
-- [⚡ Complete Analysis](results/ci_20250617_190115_15715889038_complete_report.html) - Full benchmark suite
 
 ## ⚙️ System Features
 
